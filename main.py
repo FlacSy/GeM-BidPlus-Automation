@@ -6,19 +6,18 @@ from dotenv import load_dotenv
 
 load_dotenv()
 
-from utils import config
-from browser import close_stealth_browser, launch_stealth_browser
-from utils.email_client import get_gem_otp_from_email
-from flows import (
+from utils import config  # noqa: E402
+from browser import close_stealth_browser, launch_stealth_browser  # noqa: E402
+from flows import (  # noqa: E402
     FLOW_RUNNERS,
     login_flow,
     search_flow,
 )
-from flows.flow_detector import (
+from flows.flow_detector import (  # noqa: E402
     detect_bid_participation_state,
     detect_current_flow_from_url,
 )
-from logger import logger
+from logger import logger  # noqa: E402
 
 
 def _save_page_html(page, run_id: str, suffix: str = "final") -> None:
@@ -44,7 +43,6 @@ def _run_bid_participation_from_current_step(page) -> None:
     """
     otp_env = os.environ.get("GEM_VERIFY_OTP", "").strip() or None
     last_run_flow_id = None
-    otp_fetched_from_email = False
     same_count = 0
 
     while True:

@@ -2,7 +2,7 @@
 
 import random
 import time
-from typing import TYPE_CHECKING, Optional, Tuple
+from typing import TYPE_CHECKING, Optional
 
 if TYPE_CHECKING:
     from patchright.sync_api import Page, Locator

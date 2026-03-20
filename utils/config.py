@@ -2,6 +2,7 @@
 
 import os
 import re
+import sys
 from datetime import datetime
 from pathlib import Path
 from typing import Any
@@ -345,8 +346,6 @@ def _run_id() -> str:
 
 config._ensure_debug_dirs = _ensure_debug_dirs
 config._run_id = _run_id
-
-import sys
 
 _mod = sys.modules[__name__]
 for _attr in (
