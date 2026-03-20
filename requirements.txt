@@ -1,0 +1,6 @@
+patchright>=1.52.0
+pytesseract>=0.3.10
+Pillow>=10.0.0
+python-dotenv>=1.2.2
+PyYAML>=6.0.3
+pydantic>=2.12.5
